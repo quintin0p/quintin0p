@@ -69,7 +69,7 @@ Atualmente, estou desenvolvendo meus conhecimentos em programação, bancos de d
 
   <br><br>
 
-  <sub>Construindo. Aprendendo. Evoluindo.</sub>
+  <sub>Construindo.</sub>
 
   <br><br>
 
