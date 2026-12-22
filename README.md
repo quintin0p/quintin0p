@@ -1,31 +1,31 @@
 
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:17191c,100:45494f&text=PEDRO%20LUIS%20QUINTINO&fontColor=e5e5e5&fontSize=38&fontAlignY=40&desc=DEVELOPER%20IN%20PROGRESS&descAlignY=60&descSize=13" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:17191c,100:45494f&text=PEDRO%20LUIS%20QUINTINO&fontColor=e5e5e5&fontSize=38&fontAlignY=40&desc=DESENVOLVEDOR%20EM%20FORMAÇÃO&descAlignY=60&descSize=13" width="100%" />
 
   <br>
 
   <img src="https://img.shields.io/badge/SENAI-ADS-292c30?style=flat-square&logo=bookstack&logoColor=white" />
-  <img src="https://img.shields.io/badge/STATUS-LEARNING-292c30?style=flat-square" />
+  <img src="https://img.shields.io/badge/STATUS-EM%20APRENDIZADO-292c30?style=flat-square" />
 
 </div>
 
 <br>
 
-## About me
+## Sobre mim
 
 <table>
 <tr>
 <td width="70%" valign="top">
 
-Hello! I'm **Pedro Luís Quintino**, a Systems Development student at SENAI.
+Olá! Sou **Pedro Luís Quintino**, estudante de Desenvolvimento de Sistemas no SENAI.
 
-I'm currently developing my skills in programming, databases and web development through practical projects.
+Atualmente, estou desenvolvendo meus conhecimentos em programação, bancos de dados e desenvolvimento web por meio de projetos práticos.
 
-- Systems Development student
-- Interested in software development
-- Learning Java and MySQL
-- Always improving my skills
+- Estudante de Desenvolvimento de Sistemas
+- Interessado em desenvolvimento de software
+- Aprendendo Java e MySQL
+- Sempre buscando evoluir minhas habilidades
 
 </td>
 <td width="30%" align="center" valign="middle">
@@ -38,7 +38,7 @@ I'm currently developing my skills in programming, databases and web development
 
 <br>
 
-## Technologies & Tools
+## Tecnologias e ferramentas
 
 <div align="center">
 
@@ -48,19 +48,19 @@ I'm currently developing my skills in programming, databases and web development
 
 <br>
 
-## Currently learning
+## Atualmente estudando
 
 <div align="center">
 
   <img src="https://img.shields.io/badge/Java-292c30?style=for-the-badge&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/MySQL-292c30?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Web%20Development-292c30?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/Desenvolvimento%20Web-292c30?style=for-the-badge&logo=html5&logoColor=white" />
 
 </div>
 
 <br>
 
-## Contribution Activity
+## Atividade no GitHub
 
 <div align="center">
 
@@ -74,13 +74,13 @@ I'm currently developing my skills in programming, databases and web development
 
 <div align="center">
 
-  **SPOKEN LANGUAGES**
+  **IDIOMAS**
 
-  `PORTUGUESE` — Native &nbsp; | &nbsp; `ENGLISH` — Intermediate
+  `PORTUGUÊS` — Nativo &nbsp; | &nbsp; `INGLÊS` — Intermediário
 
   <br><br>
 
-  <sub>Building. Learning. Improving.</sub>
+  <sub>Construindo. Aprendendo. Evoluindo.</sub>
 
   <br><br>
 
