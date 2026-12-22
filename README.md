@@ -26,7 +26,7 @@ I enjoy learning new technologies and turning knowledge into practical projects.
 
 - Currently studying Systems Development
 - Interested in software development
-- Learning Java and MySQL
+- Learning Java,CSS,HTML
 - Always improving my skills
 
 </td>
