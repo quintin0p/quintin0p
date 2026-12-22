@@ -46,15 +46,6 @@ Atualmente, estou desenvolvendo meus conhecimentos em programação, bancos de d
 
 </div>
 
-<br>
-
-<div align="center">
-
-  <img src="https://img.shields.io/badge/Java-292c30?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-292c30?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Desenvolvimento%20Web-292c30?style=for-the-badge&logo=html5&logoColor=white" />
-
-</div>
 
 <br>
 
