@@ -8,6 +8,10 @@
 
   <br><br>
 
+  <img src="https://i.pinimg.com/736x/48/a0/18/48a0187ad067592dcbf7e3599387f61b.jpg" width="420" />
+
+  <br><br>
+
   <img src="https://img.shields.io/badge/SENAI-ADS-303030?style=flat-square&logo=bookstack&logoColor=white" />
   <img src="https://img.shields.io/badge/STATUS-LEARNING-303030?style=flat-square" />
 
@@ -15,11 +19,13 @@
 
 <br>
 
+---
+
 ## About me
 
 I'm Pedro, a Systems Development student at SENAI.
-Currently building my knowledge in programming, databases
-and web development through practical projects and continuous learning.
+
+Currently building my knowledge in programming, databases and web development through practical projects and continuous learning.
 
 <br>
 
@@ -41,6 +47,8 @@ and web development through practical projects and continuous learning.
 - Software Development fundamentals
 
 <br>
+
+---
 
 ## GitHub Statistics
 
