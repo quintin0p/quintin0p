@@ -16,7 +16,7 @@
 
 <table>
 <tr>
-<td width="65%" valign="top">
+<td width="70%" valign="top">
 
 Hello! I'm **Pedro Luís Quintino**, a Systems Development student at SENAI.
 
@@ -28,9 +28,9 @@ I'm currently developing my skills in programming, databases and web development
 - Always improving my skills
 
 </td>
-<td width="35%" align="center" valign="middle">
+<td width="30%" align="center" valign="middle">
 
-<img src="https://i.pinimg.com/736x/a5/08/71/a508711adc44790fdf91833c2530f2cc.jpg" width="180" />
+<img src="https://i.pinimg.com/736x/48/a0/18/48a0187ad067592dcbf7e3599387f61b.jpg" width="150" />
 
 </td>
 </tr>
@@ -55,18 +55,6 @@ I'm currently developing my skills in programming, databases and web development
   <img src="https://img.shields.io/badge/Java-292c30?style=for-the-badge&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/MySQL-292c30?style=for-the-badge&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/Web%20Development-292c30?style=for-the-badge&logo=html5&logoColor=white" />
-
-</div>
-
-<br>
-
-## GitHub Statistics
-
-<div align="center">
-
-  <img src="https://github-readme-stats.vercel.app/api?username=quintin0p&show_icons=true&hide_border=true&bg_color=17191c&title_color=dedede&icon_color=999999&text_color=c9c9c9&include_all_commits=true" height="165" />
-
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=quintin0p&layout=compact&hide_border=true&bg_color=17191c&title_color=dedede&text_color=c9c9c9" height="165" />
 
 </div>
 
