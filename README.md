@@ -48,8 +48,6 @@ Atualmente, estou desenvolvendo meus conhecimentos em programação, bancos de d
 
 <br>
 
-## Atualmente estudando
-
 <div align="center">
 
   <img src="https://img.shields.io/badge/Java-292c30?style=for-the-badge&logo=openjdk&logoColor=white" />
