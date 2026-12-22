@@ -30,7 +30,7 @@ I'm currently developing my skills in programming, databases and web development
 </td>
 <td width="30%" align="center" valign="middle">
 
-<img src="https://i.pinimg.com/736x/48/a0/18/48a0187ad067592dcbf7e3599387f61b.jpg" width="150" />
+<img src="https://i.pinimg.com/736x/a5/08/71/a508711adc44790fdf91833c2530f2cc.jpg" width="150" />
 
 </td>
 </tr>
