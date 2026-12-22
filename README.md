@@ -58,7 +58,7 @@ and web development through practical projects and continuous learning.
 
 <div align="center">
 
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=quintin0p&bg_color=0d1117&color=c9d1d9&line=888888&point=ffffff&area=true&hide_border=true" width="100%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=quintin0p&bg_color=0d1117&color=c9d1d9&line=888888&point=ffffff&area=true&hide_border=true" width="100%" />
 
 </div>
 
