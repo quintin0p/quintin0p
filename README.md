@@ -1,4 +1,4 @@
-```html
+html
 <div align="center">
 
   <img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:17191c,100:45494f&text=PEDRO%20LUIS%20QUINTINO&fontColor=e5e5e5&fontSize=38&fontAlignY=40&desc=DEVELOPER%20IN%20PROGRESS&descAlignY=60&descSize=13" width="100%" />
@@ -75,4 +75,4 @@ I'm currently developing my skills in programming, databases, and web developmen
   <sub>© 2026 Pedro Luís Quintino</sub>
 
 </div>
-```
+
