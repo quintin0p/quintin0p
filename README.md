@@ -1,31 +1,31 @@
-
+```html
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:17191c,100:45494f&text=PEDRO%20LUIS%20QUINTINO&fontColor=e5e5e5&fontSize=38&fontAlignY=40&desc=DESENVOLVEDOR%20EM%20FORMAÇÃO&descAlignY=60&descSize=13" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:17191c,100:45494f&text=PEDRO%20LUIS%20QUINTINO&fontColor=e5e5e5&fontSize=38&fontAlignY=40&desc=DEVELOPER%20IN%20PROGRESS&descAlignY=60&descSize=13" width="100%" />
 
   <br>
 
   <img src="https://img.shields.io/badge/SENAI-ADS-292c30?style=flat-square&logo=bookstack&logoColor=white" />
-  <img src="https://img.shields.io/badge/STATUS-EM%20APRENDIZADO-292c30?style=flat-square" />
+  <img src="https://img.shields.io/badge/STATUS-LEARNING-292c30?style=flat-square" />
 
 </div>
 
 <br>
 
-## Sobre mim
+## About Me
 
 <table>
 <tr>
 <td width="70%" valign="top">
 
-Olá! Sou **Pedro Luís Quintino**, estudante de Desenvolvimento de Sistemas no SENAI.
+Hello! I'm **Pedro Luís Quintino**, a Systems Development student at SENAI.
 
-Atualmente, estou desenvolvendo meus conhecimentos em programação, bancos de dados e desenvolvimento web por meio de projetos práticos.
+I'm currently developing my skills in programming, databases, and web development through hands-on projects.
 
-- Estudante de Desenvolvimento de Sistemas
-- Interessado em desenvolvimento de software
-- Aprendendo Java e MySQL
-- Sempre buscando evoluir minhas habilidades
+- Systems Development student
+- Interested in software development
+- Learning Java and MySQL
+- Always looking to improve my skills
 
 </td>
 <td width="30%" align="center" valign="middle">
@@ -38,7 +38,7 @@ Atualmente, estou desenvolvendo meus conhecimentos em programação, bancos de d
 
 <br>
 
-## Tecnologias e ferramentas
+## Technologies & Tools
 
 <div align="center">
 
@@ -46,10 +46,9 @@ Atualmente, estou desenvolvendo meus conhecimentos em programação, bancos de d
 
 </div>
 
-
 <br>
 
-## Atividade no GitHub
+## GitHub Activity
 
 <div align="center">
 
@@ -63,16 +62,17 @@ Atualmente, estou desenvolvendo meus conhecimentos em programação, bancos de d
 
 <div align="center">
 
-  **IDIOMAS**
+  **LANGUAGES**
 
-  `PORTUGUÊS` — Nativo &nbsp; | &nbsp; `INGLÊS` — Intermediário
+  `PORTUGUESE` — Native &nbsp; | &nbsp; `ENGLISH` — Intermediate
 
   <br><br>
 
-  <sub>Construindo.</sub>
+  <sub>Building.</sub>
 
   <br><br>
 
   <sub>© 2026 Pedro Luís Quintino</sub>
 
 </div>
+```
